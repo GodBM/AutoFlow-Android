@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name" translatable="false">AutoFlow</string>
+    <string name="map_sim_roles">기존 사용량 조회와 회선 지정의 SIM 번호를 현재 역할로 연결</string>
+    <string name="new_shortcut">새 단축어</string>
+</resources>

@@ -1,0 +1,23 @@
+.cache/
+build/
+.gradle/
+.idea/
+.kotlin/
+*.iml
+local.properties
+.DS_Store
+.env
+.env.*
+
+# Local signing material and build outputs
+*.jks
+*.p12
+*.keystore
+*.pem
+*.key
+passphrase
+keystore.properties
+signing.properties
+*.apk
+*.idsig
+*.aab

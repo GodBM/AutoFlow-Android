@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="page_inset">16dp</dimen>
+    <dimen name="list_item_gap">8dp</dimen>
+    <dimen name="list_group_gap">2dp</dimen>
+    <dimen name="form_gap">12dp</dimen>
+</resources>

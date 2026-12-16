@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application' version '8.8.2'
+}
+
+android {
+    namespace 'kr.bbm.foldflow'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+
+    defaultConfig {
+        applicationId 'kr.bbm.foldflow'
+        minSdk 30
+        targetSdk 35
+        versionCode 26
+        versionName '0.19.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.material:material:1.14.0'
+    implementation 'androidx.slidingpanelayout:slidingpanelayout:1.2.0'
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+}
+
+// Keep the workflow engine tests runnable without a device or a Unix shell.
+def compileDomainTests = tasks.register('compileDomainTests', JavaCompile) {
+    source fileTree('src/main/java/kr/bbm/foldflow') {
+        include 'UpdatePolicy.java', 'SimRole.java', 'Kit.java', 'SmartPolicy.java', 'ShortcutOptions.java', 'Billing.java', 'AutomationRule.java', 'ShortcutAccess.java', 'AppOpenPolicy.java', 'HomePolicy.java', 'MenuMotion.java', 'BackMotion.java', 'LibraryActions.java', 'ActionSearch.java', 'NoticeMotion.java', 'WidgetGrid.java', 'TrashPolicy.java', 'SimPolicy.java', 'Workflow.java', 'Program.java', 'DeviceOption.java', 'RestorePolicy.java',
+                'EditHistory.java', 'Trigger.java', 'UsageHistory.java', 'NetworkUsage.java'
+    }
+    source 'tests/EngineTest.java'
+    options.encoding = 'UTF-8'
+    options.release = 17
+    classpath = files()
+    destinationDirectory = layout.buildDirectory.dir('domain-tests/classes')
+}
+
+tasks.register('domainTest', JavaExec) {
+    group = 'verification'
+    description = 'Run the shortcut and SIM policy tests on the JVM.'
+    classpath = files(compileDomainTests.flatMap { it.destinationDirectory })
+    mainClass = 'kr.bbm.foldflow.EngineTest'
+}
+
+tasks.named('check') { dependsOn 'domainTest' }

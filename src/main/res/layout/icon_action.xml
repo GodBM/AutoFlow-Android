@@ -1,0 +1,3 @@
+<com.google.android.material.button.MaterialButton xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.Material3Expressive.Button.IconButton.Standard"
+    android:layout_width="48dp" android:layout_height="48dp"/>

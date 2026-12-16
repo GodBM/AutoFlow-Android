@@ -1,0 +1,9 @@
+<appwidget-provider xmlns:tools="http://schemas.android.com/tools" tools:targetApi="31"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="52dp" android:minHeight="52dp"
+    android:targetCellWidth="1" android:targetCellHeight="1"
+    android:minResizeWidth="40dp" android:minResizeHeight="40dp"
+    android:resizeMode="horizontal|vertical" android:widgetFeatures="reconfigurable"
+    android:initialLayout="@layout/widget_single" android:previewLayout="@layout/widget_single"
+    android:description="@string/widget_single_desc" android:widgetCategory="home_screen"
+    android:configure="kr.bbm.foldflow.WidgetSetup" android:updatePeriodMillis="0"/>

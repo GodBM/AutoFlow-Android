@@ -1,0 +1,24 @@
+<!-- The SVG's 512-unit artboard fills the middle 72 dp of the 108 dp layer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="768" android:viewportHeight="768">
+    <group android:translateX="128" android:translateY="128">
+        <path android:pathData="M256.028 90.5851L428.056 202.028L256.028 313.47L84.0001 202.028L256.028 90.5851Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear"
+                    android:startX="342.042" android:startY="116.014"
+                    android:endX="170.014" android:endY="288.042"
+                    android:startColor="#F1F1F1" android:endColor="#737373" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M428.056 307.262L256.028 418.705L84 307.262L149.222 265.011L256.028 339.075L362.834 265.011L428.056 307.262Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear"
+                    android:startX="256.028" android:startY="265.011"
+                    android:endX="256.028" android:endY="418.705"
+                    android:startColor="#F1F1F1" android:endColor="#737373" />
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

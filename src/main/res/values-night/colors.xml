@@ -1,0 +1,23 @@
+<resources>
+    <color name="autoflow_primary">#B4C4FF</color>
+    <color name="autoflow_on_primary">#0D2462</color>
+    <color name="autoflow_primary_container">#263D89</color>
+    <color name="autoflow_on_primary_container">#E5EAFF</color>
+    <color name="autoflow_secondary_container">#313B56</color>
+    <color name="autoflow_on_secondary_container">#DCE4FF</color>
+    <color name="autoflow_surface">#10131C</color>
+    <color name="autoflow_on_surface">#EDF0FD</color>
+    <color name="autoflow_on_surface_variant">#B7C0D6</color>
+    <color name="autoflow_container">#202635</color>
+    <color name="autoflow_container_low">#1B2030</color>
+    <color name="autoflow_outline">#3A435B</color>
+    <color name="autoflow_error">#FFB4A9</color>
+    <color name="autoflow_secondary">#B7C9EF</color>
+    <color name="autoflow_on_secondary">#243148</color>
+    <color name="autoflow_tertiary">#95D5BE</color>
+    <color name="autoflow_tertiary_container">#0D513E</color>
+    <color name="autoflow_on_tertiary_container">#B1F1D9</color>
+    <color name="autoflow_highest">#343B4B</color>
+    <color name="autoflow_high">#2B3242</color>
+    <color name="autoflow_lowest">#0B101B</color>
+</resources>

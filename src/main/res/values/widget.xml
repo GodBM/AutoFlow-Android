@@ -1,0 +1,22 @@
+<resources>
+    <string name="widget_collection">단축어 모음</string>
+    <string name="widget_single">단일 단축어</string>
+    <string name="widget_collection_desc">즐겨찾기 또는 직접 고른 단축어를 모아서 실행합니다.</string>
+    <string name="widget_single_desc">선택한 단축어 하나를 홈 화면에서 실행합니다.</string>
+    <string name="widget_pick">단축어 선택</string>
+    <string name="widget_favorites">즐겨찾기</string>
+    <string name="widget_next">다음 페이지</string>
+    <string name="widget_edit">위젯 편집</string>
+    <string name="widget_sample_first">단축어 1</string>
+    <string name="widget_sample_second">단축어 2</string>
+    <string name="widget_sample_third">단축어 3</string>
+    <color name="widget_base">@color/autoflow_surface</color>
+    <color name="widget_fill">@color/autoflow_primary_container</color>
+    <color name="widget_icon">@color/autoflow_primary</color>
+    <color name="widget_ink">@color/autoflow_on_primary_container</color>
+    <color name="widget_title">@color/autoflow_on_surface</color>
+    <!-- RemoteViews are inflated by the launcher with framework ImageView, never AppCompatImageView. -->
+    <style name="WidgetImage">
+        <item name="android:tint">@color/widget_icon</item>
+    </style>
+</resources>
